@@ -9,4 +9,4 @@ The idea is to create a set of files and scripts so that an end to end overview 
 
 ### Movie Data Analytics
 
-The idea is to take the dump of movie names and ratings, load data into HDFS, perform various forms of analysis. Link to the repository: https://github.com/rajeshkancharla/movie-data-analysis/wiki/Welcome-to-the-movie-data-analysis-wiki!
+The idea is to take the dump of movie names and ratings, load data into HDFS, perform various forms of analysis. Link to the repository: https://github.com/rajeshkancharla/movie-data-analysis/wiki
