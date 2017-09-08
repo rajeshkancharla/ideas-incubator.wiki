@@ -7,6 +7,13 @@ I've been in the software industry for quite some time (it feels like ages!) and
 
 The idea is to create a set of files and scripts so that an end to end overview of Hadoop Eco system can be obtained. It deals with data landing from relational database into HDFS, processing data in HDFS, extracting data and analysing it. Link to the repository: https://github.com/rajeshkancharla/bigdata-babysteps/wiki
 
+### Big Data - Mini Projects
+
+After learning the baby-steps for big data, there is no better way to start implementing them with minor projects. A series of smaller projects have been taken up which predominantly deal with loading the source data into Hadoop and perform analysis on that data. 
+Link to the repositories: https://github.com/rajeshkancharla/bigdata-mini-project1-stack_exchange
+                          https://github.com/rajeshkancharla/bigdata-mini-project2-imdb_data
+                          https://github.com/rajeshkancharla/bigdata-mini-project3-market_analysis
+
 ### Movie Data Analytics
 
 The idea is to take the dump of movie names and ratings, load data into HDFS, perform various forms of analysis. Link to the repository: https://github.com/rajeshkancharla/movie-data-analysis/wiki
