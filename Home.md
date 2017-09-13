@@ -17,3 +17,7 @@ Link to the repositories: https://github.com/rajeshkancharla/bigdata-mini-projec
 ### Movie Data Analytics
 
 The idea is to take the dump of movie names and ratings, load data into HDFS, perform various forms of analysis. Link to the repository: https://github.com/rajeshkancharla/movie-data-analysis/wiki
+
+### Image recognition
+
+The idea is to process a few hundreds of pictures and perform image recognition and return the values as in how many pictures a particular individual is present. I've a large database of image files which I take in my DSLR, so "big-data" shouldn't be a problem.
