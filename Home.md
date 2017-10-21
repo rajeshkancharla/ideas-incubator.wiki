@@ -10,17 +10,19 @@ The idea is to create a set of files and scripts so that an end to end overview 
 ### Big Data - Mini Projects
 
 After learning the baby-steps for big data, there is no better way to start implementing them with minor projects. A series of smaller projects have been taken up which predominantly deal with loading the source data into Hadoop and perform analysis on that data. 
-Link to the repositories: https://github.com/rajeshkancharla/bigdata-mini-project1-stack_exchange
-                          https://github.com/rajeshkancharla/bigdata-mini-project2-imdb_data
-                          https://github.com/rajeshkancharla/bigdata-mini-project3-market_analysis
+Link to the repositories: 
+* https://github.com/rajeshkancharla/bigdata-mini-project1-stack_exchange
+* https://github.com/rajeshkancharla/bigdata-mini-project2-imdb_data
+* https://github.com/rajeshkancharla/bigdata-mini-project3-market_analysis
 
 ### Data Analytics using Python
 
 A lot of data is available in the internet as datasets that can be downloaded and further analyzed for making calculated judgements. By using the Python packages, a detailed analysis will be performed on multiple datasets.
-Link to the repositories: https://github.com/rajeshkancharla/annual-co2-emissions
-                          https://github.com/rajeshkancharla/MachineLearningWithPython
-                          https://github.com/rajeshkancharla/movie-data-analysis
-# Link to large volumes of data: https://github.com/rajeshkancharla/awesome-public-datasets
+Link to the repositories: 
+* https://github.com/rajeshkancharla/annual-co2-emissions
+* https://github.com/rajeshkancharla/MachineLearningWithPython
+* https://github.com/rajeshkancharla/movie-data-analysis
+#### Link to large volumes of data: https://github.com/rajeshkancharla/awesome-public-datasets
 
 ### Image recognition
 
