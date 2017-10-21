@@ -20,7 +20,7 @@ A lot of data is available in the internet as datasets that can be downloaded an
 Link to the repositories: https://github.com/rajeshkancharla/annual-co2-emissions
                           https://github.com/rajeshkancharla/MachineLearningWithPython
                           https://github.com/rajeshkancharla/movie-data-analysis
-Link to large volumes of data: https://github.com/rajeshkancharla/awesome-public-datasets
+# Link to large volumes of data: https://github.com/rajeshkancharla/awesome-public-datasets
 
 ### Image recognition
 
