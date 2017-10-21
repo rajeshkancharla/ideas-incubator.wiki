@@ -22,6 +22,7 @@ Link to the repositories:
 * https://github.com/rajeshkancharla/annual-co2-emissions
 * https://github.com/rajeshkancharla/MachineLearningWithPython
 * https://github.com/rajeshkancharla/movie-data-analysis
+* https://github.com/rajeshkancharla/ipl-data-analysis
 #### Link to large volumes of data: 
 https://github.com/rajeshkancharla/awesome-public-datasets
 
