@@ -14,9 +14,12 @@ Link to the repositories: https://github.com/rajeshkancharla/bigdata-mini-projec
                           https://github.com/rajeshkancharla/bigdata-mini-project2-imdb_data
                           https://github.com/rajeshkancharla/bigdata-mini-project3-market_analysis
 
-### Movie Data Analytics
+### Data Analytics using Python
 
-The idea is to take the dump of movie names and ratings, load data into HDFS, perform various forms of analysis. Link to the repository: https://github.com/rajeshkancharla/movie-data-analysis/wiki
+A lot of data is available in the internet as datasets that can be downloaded and further analyzed for making calculated judgements. By using the Python packages, a detailed analysis will be performed on multiple datasets.
+Link to the repositories: https://github.com/rajeshkancharla/annual-co2-emissions
+                          https://github.com/rajeshkancharla/MachineLearningWithPython
+                          https://github.com/rajeshkancharla/movie-data-analysis
 
 ### Image recognition
 
